@@ -3,132 +3,302 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>بيت القهوة — قهوة مختصة تُحمَّص كل أسبوع</title>
-<meta name="description" content="بيت القهوة: حبوب مختصة محمصة كل أسبوع، توصيل لكل القاهرة والجيزة في ٢٤ ساعة.">
+<title>عيادة نيل للأسنان — حجز في نفس اليوم، القاهرة الجديدة</title>
+<meta name="description" content="عيادة نيل للأسنان في القاهرة الجديدة: كشف وتنظيف وحشوات وتقويم وزراعة. حجز في نفس اليوم، وأسعار معلنة قبل الكشف.">
+<meta name="theme-color" content="#0d2b2a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-  :root{
-    --ink:#0b1a2b; --navy:#0e2038; --lime:#c8ff2e; --paper:#f7f5ef; --muted:#5b6b7c;
-  }
-  *{box-sizing:border-box}
-  html,body{margin:0;padding:0}
-  body{
-    font-family:"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;
-    background:var(--paper); color:var(--ink); line-height:1.7;
-    -webkit-font-smoothing:antialiased;
-  }
-  .wrap{max-width:1080px;margin:0 auto;padding:0 20px}
-  header{background:var(--navy);color:#fff;padding:14px 0}
-  header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-  .logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:20px}
-  .dot{width:12px;height:12px;border-radius:50%;background:var(--lime);box-shadow:0 0 14px var(--lime)}
-  nav a{color:#cfe0f0;text-decoration:none;margin-inline-start:18px;font-size:15px}
-  nav a:hover{color:var(--lime)}
-  .hero{background:linear-gradient(160deg,var(--navy),#123052 70%);color:#fff;padding:72px 0 84px;position:relative;overflow:hidden}
-  .hero:after{content:"";position:absolute;inset:auto -80px -120px auto;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,var(--lime),transparent 65%);opacity:.22}
-  .hero h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:0 0 16px;max-width:16ch}
-  .hero p{font-size:clamp(16px,2vw,20px);color:#cfe0f0;margin:0 0 28px;max-width:46ch}
-  .cta{display:inline-flex;align-items:center;gap:10px;background:var(--lime);color:#0b1a2b;font-weight:800;
-       padding:16px 28px;border-radius:999px;text-decoration:none;font-size:18px;border:0;cursor:pointer}
-  .cta:hover{transform:translateY(-1px)}
-  .cta.ghost{background:transparent;color:#fff;border:2px solid #33506f;margin-inline-start:12px}
-  .badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:34px}
-  .badge{background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.16);border-radius:999px;padding:8px 16px;font-size:14px;color:#dbe8f5}
-  section{padding:64px 0}
-  h2{font-size:clamp(24px,3.4vw,34px);margin:0 0 10px}
-  .sub{color:var(--muted);margin:0 0 36px;max-width:52ch}
-  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-  .card{background:#fff;border:1px solid #e6e1d5;border-radius:18px;padding:24px}
-  .card h3{margin:0 0 8px;font-size:19px}
-  .card p{margin:0;color:var(--muted);font-size:15px}
-  .price{font-weight:800;color:var(--ink);margin-top:14px;font-size:17px}
-  .steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:22px;counter-reset:s}
-  .step{position:relative;padding-top:44px}
-  .step:before{counter-increment:s;content:counter(s);position:absolute;top:0;inset-inline-start:0;width:32px;height:32px;
-    border-radius:10px;background:var(--navy);color:var(--lime);display:grid;place-items:center;font-weight:800}
-  .step h3{margin:0 0 6px;font-size:17px}
-  .step p{margin:0;color:var(--muted);font-size:15px}
-  .band{background:var(--navy);color:#fff}
-  .band h2{color:#fff}
-  .band .sub{color:#a9c2da}
-  .quote{background:#132a45;border:1px solid #23425f;border-radius:18px;padding:24px;font-size:16px;color:#dbe8f5}
-  .quote strong{color:var(--lime);display:block;margin-top:12px;font-size:14px}
-  footer{padding:36px 0;color:var(--muted);font-size:14px;text-align:center}
-  .float{position:fixed;inset-inline-start:20px;bottom:20px;z-index:9}
-  @media(max-width:640px){nav{display:none}.cta.ghost{margin:12px 0 0}}
+:root{
+  --ink:#0d2b2a; --ink-2:#123f3c; --teal:#0f766e; --teal-2:#14b8a6;
+  --lime:#c8ff2e; --sand:#f6f4ee; --white:#fff; --muted:#5a6b69;
+  --line:#e2e0d6; --shadow:0 18px 40px -24px rgba(13,43,42,.45);
+  --step-1:clamp(28px,4.6vw,46px); --step-2:clamp(22px,3vw,30px); --step-3:19px;
+  --r:16px; --r-lg:24px; --pad:clamp(16px,4vw,28px);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sand);color:var(--ink);
+  font-family:"IBM Plex Sans Arabic","Segoe UI",Tahoma,sans-serif;
+  font-size:16px;line-height:1.75;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-inline:var(--pad)}
+.skip{position:absolute;inset-inline-start:-9999px}
+.skip:focus{inset-inline-start:16px;top:12px;background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;z-index:50}
+header{position:sticky;top:0;z-index:30;background:rgba(246,244,238,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-block:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;font-size:18px;text-decoration:none}
+.mark{width:34px;height:34px;border-radius:11px;background:var(--ink);display:grid;place-items:center;color:var(--lime);font-weight:700}
+nav{display:none;gap:22px;font-size:15px}
+nav a{text-decoration:none;color:var(--muted)}
+nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  min-height:48px;padding:0 22px;border-radius:999px;font-weight:600;font-size:16px;
+  text-decoration:none;border:0;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.btn-primary{background:var(--teal);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{transform:translateY(-1px);background:#0b5f59}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid #cfd6cf}
+.btn-ghost:hover{border-color:var(--teal);color:var(--teal)}
+.hero{padding-block:clamp(36px,6vw,72px)}
+.hero-grid{display:grid;gap:32px;align-items:center}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;background:#e6f4f1;color:#0b5f59;
+  font-size:14px;font-weight:600;padding:7px 14px;border-radius:999px;margin:0 0 18px}
+.eyebrow i{width:8px;height:8px;border-radius:50%;background:var(--teal-2)}
+h1{font-size:var(--step-1);line-height:1.3;margin:0 0 16px;letter-spacing:-.5px}
+.lead{font-size:clamp(16px,1.9vw,19px);color:var(--muted);margin:0 0 26px;max-width:46ch}
+.actions{display:flex;flex-wrap:wrap;gap:12px}
+.trust{display:flex;flex-wrap:wrap;gap:8px;margin-top:26px;padding:0;list-style:none}
+.trust li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 14px;font-size:14px;color:var(--muted)}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);box-shadow:var(--shadow)}
+.appt{padding:22px}
+.appt h2{font-size:var(--step-3);margin:0 0 4px}
+.appt p{margin:0 0 16px;color:var(--muted);font-size:14px}
+.row{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.row:last-of-type{border-bottom:0}
+.row b{font-weight:600}
+.slot{display:inline-flex;align-items:center;gap:6px;color:var(--teal);font-weight:600;font-size:14px}
+section{padding-block:clamp(44px,6vw,76px)}
+.sec-head{max-width:52ch;margin-bottom:clamp(24px,4vw,40px)}
+h2.h{font-size:var(--step-2);margin:0 0 10px;letter-spacing:-.3px}
+.sec-head p{margin:0;color:var(--muted)}
+.grid{display:grid;gap:16px;grid-template-columns:minmax(0,1fr)}
+.svc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;transition:transform .18s,box-shadow .18s}
+.svc:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.svc .ic{width:40px;height:40px;border-radius:12px;background:#e6f4f1;display:grid;place-items:center;margin-bottom:14px}
+.svc h3{margin:0 0 6px;font-size:17px}
+.svc p{margin:0;color:var(--muted);font-size:15px}
+.price{margin-top:14px;font-weight:700;color:var(--ink-2)}
+.price span{font-weight:400;color:var(--muted);font-size:13px}
+.band{background:var(--ink);color:#fff}
+.band .sec-head p{color:#a9c4c1}
+.steps{display:grid;gap:20px;counter-reset:s;grid-template-columns:1fr}
+.step{padding-top:46px;position:relative}
+.step:before{counter-increment:s;content:counter(s);position:absolute;top:0;inset-inline-start:0;
+  width:34px;height:34px;border-radius:11px;background:var(--lime);color:var(--ink);display:grid;place-items:center;font-weight:700}
+.step h3{margin:0 0 6px;font-size:17px}
+.step p{margin:0;color:#a9c4c1;font-size:15px}
+.doc{background:#fff;border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.doc .ph{aspect-ratio:4/3;background:linear-gradient(150deg,#dff0ed,#eef6f4);display:grid;place-items:center;color:#8fb3ae;font-size:13px}
+.doc .bd{padding:18px}
+.doc h3{margin:0 0 2px;font-size:17px}
+.doc p{margin:0;color:var(--muted);font-size:14px}
+.quotes{display:grid;gap:16px;grid-template-columns:1fr}
+.q{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.q p{margin:0 0 12px;font-size:15px}
+.q cite{font-style:normal;font-size:14px;color:var(--muted)}
+.book{display:grid;gap:24px;grid-template-columns:minmax(0,1fr);background:#fff;border:1px solid var(--line);border-radius:var(--r-lg);padding:clamp(20px,4vw,36px)}
+.field{display:grid;gap:6px;margin-bottom:14px;min-width:0}
+.book>div{min-width:0}
+label{font-size:14px;font-weight:600}
+input,select{font:inherit;width:100%;max-width:100%;min-width:0;min-height:48px;padding:10px 14px;border:1.5px solid #d8ded8;border-radius:12px;background:#fbfbf8;color:var(--ink)}
+input:focus,select:focus{outline:3px solid #b7e6df;outline-offset:1px;border-color:var(--teal)}
+.info{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+.info li{display:flex;gap:10px;font-size:15px;color:var(--muted)}
+.info b{color:var(--ink);display:block;font-size:15px}
+footer{background:var(--ink);color:#9fb8b5;padding-block:34px;font-size:14px}
+footer .wrap{display:grid;gap:18px}
+footer a{color:#cfe0dd;text-decoration:none}
+.fab{position:fixed;inset-inline-start:16px;bottom:16px;z-index:40;box-shadow:0 12px 30px -10px rgba(13,43,42,.6)}
+@media(min-width:640px){
+  .grid{grid-template-columns:repeat(2,1fr)}
+  .steps,.quotes{grid-template-columns:repeat(2,1fr)}
+}
+@media(min-width:900px){
+  nav{display:flex}
+  .hero-grid{grid-template-columns:1.15fr .85fr}
+  .grid{grid-template-columns:repeat(3,1fr)}
+  .steps{grid-template-columns:repeat(3,1fr)}
+  .quotes{grid-template-columns:repeat(3,1fr)}
+  .book{grid-template-columns:1.1fr .9fr}
+  footer .wrap{grid-template-columns:2fr 1fr 1fr;align-items:start}
+  .fab{display:none}
+}
+@media(max-width:420px){
+  .brand{font-size:15px;gap:8px}
+  .mark{width:30px;height:30px;border-radius:9px;font-size:15px}
+  .bar>.btn-primary{min-height:42px;padding:0 14px;font-size:14px}
+  .trust li{font-size:13px;padding:7px 12px}
+  h1{font-size:clamp(26px,7.4vw,34px)}
+}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">تخطَّ إلى المحتوى</a>
+
 <header>
-  <div class="wrap">
-    <div class="logo"><span class="dot"></span> بيت القهوة</div>
-    <nav>
-      <a href="#menu">المنيو</a>
-      <a href="#how">إزاي بنشتغل</a>
-      <a href="#why">ليه إحنا</a>
+  <div class="wrap bar">
+    <a class="brand" href="#main"><span class="mark">ن</span> عيادة نيل للأسنان</a>
+    <nav aria-label="روابط الصفحة">
+      <a href="#services">الخدمات</a>
+      <a href="#how">إزاي بتحجز</a>
+      <a href="#doctors">الأطباء</a>
+      <a href="#booking">الحجز</a>
     </nav>
+    <a class="btn btn-primary" href="#booking">احجز موعد</a>
   </div>
 </header>
 
-<div class="hero">
-  <div class="wrap">
-    <h1>قهوة تُحمَّص كل أسبوع، وتوصلك في ٢٤ ساعة</h1>
-    <p>حبوب مختصة من إثيوبيا والبرازيل، بنحمّصها بعد طلبك مش قبلها. اطلب على واتساب، وإحنا نوصّلك لكل القاهرة والجيزة.</p>
-    <a class="cta" href="https://wa.me/201000000000?text=%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B7%D9%84%D8%A8%20%D9%82%D9%87%D9%88%D8%A9">اطلب على واتساب</a>
-    <a class="cta ghost" href="#menu">شوف المنيو</a>
-    <div class="badges">
-      <span class="badge">تحميص بعد الطلب</span>
-      <span class="badge">توصيل ٢٤ ساعة</span>
-      <span class="badge">دفع عند الاستلام</span>
+<main id="main">
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="eyebrow"><i></i> مواعيد متاحة النهاردة في القاهرة الجديدة</p>
+        <h1>علاج أسنان من غير خوف، وسعر معلن قبل ما تقعد على الكرسي</h1>
+        <p class="lead">فريق متخصص في علاج الأسنان العام والتجميل، بأجهزة تعقيم حديثة ومواعيد محترمة. تعرف السعر والتشخيص قبل ما تبدأ، وتخرج بخطة مكتوبة.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#booking">احجز موعد في نفس اليوم</a>
+          <a class="btn btn-ghost" href="tel:+201000000000">اتصل بالعيادة</a>
+        </div>
+        <ul class="trust">
+          <li>كشف ٢٠ دقيقة كامل</li>
+          <li>خطة علاج مكتوبة</li>
+          <li>دفع بالتقسيط على ٣ شهور</li>
+          <li>مواعيد مسائية لحد ١٠م</li>
+        </ul>
+      </div>
+
+      <div class="card appt" aria-label="أقرب المواعيد المتاحة">
+        <h2>أقرب المواعيد</h2>
+        <p>النهاردة — الأربعاء ١٧ ديسمبر</p>
+        <div class="row"><span>د. سلمى عادل — كشف</span><span class="slot">٥:٣٠ م · متاح</span></div>
+        <div class="row"><span>د. كريم فتحي — تنظيف</span><span class="slot">٦:١٥ م · متاح</span></div>
+        <div class="row"><span>د. سلمى عادل — حشو</span><span class="slot">٧:٠٠ م · متاح</span></div>
+        <div class="row"><span>د. منى شاكر — تقويم</span><span class="slot">٨:٤٥ م · آخر ميعاد</span></div>
+        <a class="btn btn-primary" href="#booking" style="width:100%;margin-top:16px">اختار ميعادك</a>
+      </div>
     </div>
   </div>
-</div>
 
-<section id="menu">
-  <div class="wrap">
-    <h2>المنيو</h2>
-    <p class="sub">كل كيس ٢٥٠ جرام، مطحون أو حبوب — انت اللي تختار.</p>
-    <div class="grid">
-      <div class="card"><h3>إثيوبيا يرقاتشيف</h3><p>حموضة عالية، ياسمين وخوخ، تحميص فاتح.</p><div class="price">٣٢٠ جنيه</div></div>
-      <div class="card"><h3>البرازيل سانتوس</h3><p>شوكولاتة وبندق، جسم ثقيل، تحميص متوسط.</p><div class="price">٢٨٠ جنيه</div></div>
-      <div class="card"><h3>خلطة البيت</h3><p>٧٠٪ برازيل و٣٠٪ كولومبيا — للاسبرسو والتركي.</p><div class="price">٢٥٠ جنيه</div></div>
+  <section id="services">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h">الخدمات والأسعار</h2>
+        <p>الأسعار دي شاملة الكشف والمواد. أي حاجة زيادة بتتكتب في الخطة قبل ما نبدأ، ومفيش مفاجآت في الآخر.</p>
+      </div>
+      <div class="grid">
+        <article class="svc">
+          <div class="ic" aria-hidden="true">🦷</div>
+          <h3>كشف وتشخيص</h3>
+          <p>كشف كامل بالأشعة البانورامية وخطة علاج مكتوبة تسلمها في إيدك.</p>
+          <div class="price">٣٠٠ جنيه <span>· الكشف بيتخصم من العلاج</span></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true">✨</div>
+          <h3>تنظيف وتلميع</h3>
+          <p>إزالة الجير والتلوين بالموجات فوق الصوتية، جلسة واحدة ٤٥ دقيقة.</p>
+          <div class="price">٩٠٠ جنيه <span>· الجلسة كاملة</span></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true">🪥</div>
+          <h3>حشو تجميلي</h3>
+          <p>حشو بالضوء بلون السن، من غير ألم، وبيخلص في جلسة واحدة.</p>
+          <div class="price">من ١٢٠٠ جنيه <span>· حسب حجم الضرس</span></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true">🩺</div>
+          <h3>علاج عصب</h3>
+          <p>علاج جذور بالمجهر، جلسة أو جلستين حسب الحالة.</p>
+          <div class="price">من ٢٥٠٠ جنيه <span>· الجلسة</span></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true">😁</div>
+          <h3>تقويم أسنان</h3>
+          <p>تقويم ثابت أو شفاف، بخطة أشعة رقمية ومتابعة كل شهر.</p>
+          <div class="price">من ١٨٠٠٠ جنيه <span>· على ٣ دفعات</span></div>
+        </article>
+        <article class="svc">
+          <div class="ic" aria-hidden="true">🔧</div>
+          <h3>زراعة وتلبيس</h3>
+          <p>زراعة فورية وتلبيس زيركون، بضمان ٥ سنين على الزرعة.</p>
+          <div class="price">من ١٢٠٠٠ جنيه <span>· حسب النوع</span></div>
+        </article>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section class="band" id="how">
-  <div class="wrap">
-    <h2>إزاي بنشتغل</h2>
-    <p class="sub">ثلاث خطوات، ومن غير ما تسيب البيت.</p>
-    <div class="steps">
-      <div class="step"><h3>اختار</h3><p>تبعتلنا رسالة على واتساب بالكيس اللي عاجبك.</p></div>
-      <div class="step"><h3>نحمّص</h3><p>بنحمّص طلبك في نفس اليوم، وبنكتب تاريخ التحميص على الكيس.</p></div>
-      <div class="step"><h3>يوصلك</h3><p>خلال ٢٤ ساعة في القاهرة والجيزة، وتدفع عند الاستلام.</p></div>
+  <section class="band" id="how">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h">إزاي بتحجز</h2>
+        <p>ثلاث خطوات، ومفيش انتظار على التليفون.</p>
+      </div>
+      <div class="steps">
+        <div class="step"><h3>ابعت الطلب</h3><p>اكتب اسمك ورقمك ونوع العلاج، وهنرد عليك في أقل من ساعة في مواعيد العمل.</p></div>
+        <div class="step"><h3>ثبّت الميعاد</h3><p>نبعتلك ميعادين تختار منهم، وتأكيد على واتساب قبلها بيوم.</p></div>
+        <div class="step"><h3>تعال في ميعادك</h3><p>الكشف في وقته بالظبط، وتخرج بخطة مكتوبة وسعر نهائي.</p></div>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<section id="why">
-  <div class="wrap">
-    <h2>ليه إحنا</h2>
-    <p class="sub">مش بنبيع قهوة قديمة في أكياس لامعة.</p>
-    <div class="grid">
-      <div class="card"><h3>تاريخ تحميص مكتوب</h3><p>مش «تاريخ إنتاج». تعرف بالظبط إمتى اتحمصت.</p></div>
-      <div class="card"><h3>من غير وسيط</h3><p>بنشتري الحبوب على طول من المزارع، والسعر بيروح للقهوة مش للتغليف.</p></div>
-      <div class="card"><h3>لو مش عاجبك</h3><p>رجّع الكيس مفتوح، ونرجّعلك فلوسك كاملة.</p></div>
+  <section id="doctors">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2 class="h">الأطباء</h2>
+        <p>كل طبيب متخصص في مجاله، ومتابعتك بتبقى مع نفس الطبيب من أول زيارة.</p>
+      </div>
+      <div class="grid">
+        <article class="doc"><div class="ph">صورة د. سلمى</div><div class="bd"><h3>د. سلمى عادل</h3><p>علاج عام وتجميل — ١٢ سنة خبرة، جامعة عين شمس</p></div></article>
+        <article class="doc"><div class="ph">صورة د. كريم</div><div class="bd"><h3>د. كريم فتحي</h3><p>جراحة فم وزراعة — ٩ سنين خبرة، جامعة القاهرة</p></div></article>
+        <article class="doc"><div class="ph">صورة د. منى</div><div class="bd"><h3>د. منى شاكر</h3><p>تقويم أسنان — ٧ سنين خبرة، جامعة عين شمس</p></div></article>
+      </div>
     </div>
-    <div class="quote" style="margin-top:24px">
-      «أول مرة أشرب قهوة بحس إن فيها طعم فاكهة فعلاً. الكيس وصلني وريحته مالية الأوضة.»
-      <strong>— منى، مدينة نصر</strong>
-    </div>
-  </div>
-</section>
+  </section>
 
-<div class="float">
-  <a class="cta" href="https://wa.me/201000000000">اطلب دلوقتي</a>
-</div>
+  <section>
+    <div class="wrap">
+      <div class="sec-head"><h2 class="h">آراء المرضى</h2><p>تقييمات حقيقية من جوجل مابس، من ٢١٤ تقييم بمتوسط ٤.٨ من ٥.</p></div>
+      <div class="quotes">
+        <blockquote class="q"><p>«كنت خايفة من علاج العصب جدًا. د. سلمى شرحتلي كل خطوة قبل ما تعملها، ومحستش بأي ألم.»</p><cite>— هبة، مدينة نصر</cite></blockquote>
+        <blockquote class="q"><p>«السعر اللي قالوه في الأول هو اللي دفعته بالظبط، ومفيش أي إضافات.»</p><cite>— محمود، التجمع الخامس</cite></blockquote>
+        <blockquote class="q"><p>«حجزت أونلاين الساعة ١١ الصبح ودخلت نفس اليوم ٦ ونص. مفيش انتظار.»</p><cite>— سارة، القاهرة الجديدة</cite></blockquote>
+      </div>
+    </div>
+  </section>
+
+  <section id="booking">
+    <div class="wrap">
+      <div class="book">
+        <div>
+          <h2 class="h">احجز موعدك</h2>
+          <p style="color:var(--muted);margin:0 0 20px">اكتب بياناتك وهنكلمك في أقل من ساعة في مواعيد العمل. الكشف ٣٠٠ جنيه وبيتخصم من العلاج.</p>
+          <form action="https://wa.me/201000000000" method="get" target="_blank" rel="noopener">
+            <div class="field"><label for="n">الاسم</label><input id="n" name="name" autocomplete="name" placeholder="اسمك الكامل" required></div>
+            <div class="field"><label for="p">رقم الموبايل</label><input id="p" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="01xxxxxxxxx" required></div>
+            <div class="field"><label for="s">نوع العلاج</label>
+              <select id="s" name="service">
+                <option>كشف وتشخيص</option><option>تنظيف وتلميع</option><option>حشو تجميلي</option>
+                <option>علاج عصب</option><option>تقويم</option><option>زراعة</option>
+              </select>
+            </div>
+            <button class="btn btn-primary" type="submit" style="width:100%">ابعت الطلب على واتساب</button>
+            <p style="font-size:13px;color:var(--muted);margin:12px 0 0">بالضغط على الزر بتفتح واتساب برسالة جاهزة فيها بياناتك.</p>
+          </form>
+        </div>
+        <div>
+          <ul class="info">
+            <li>📍<span><b>العنوان</b>٥ ش التسعين الشمالي، التجمع الخامس، القاهرة الجديدة — الدور التاني</span></li>
+            <li>🕘<span><b>المواعيد</b>السبت للخميس ١٢م — ١٠م · الجمعة مقفول</span></li>
+            <li>📞<span><b>التليفون</b><a href="tel:+201000000000" style="text-decoration:none">٠١٠٠ ٠٠٠ ٠٠٠٠</a></span></li>
+            <li>💳<span><b>الدفع</b>كاش أو فيزا، وتقسيط على ٣ شهور للعلاجات فوق ٥٠٠٠ جنيه</span></li>
+            <li>🚗<span><b>الوصول</b>باركينج مجاني، والدخول من الشارع الجانبي</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<a class="btn btn-primary fab" href="#booking">احجز موعد</a>
 
 <footer>
-  بيت القهوة · القاهرة · من السبت للخميس ٩ص — ٧م
+  <div class="wrap">
+    <div><strong style="color:#fff">عيادة نيل للأسنان</strong><br>القاهرة الجديدة — التجمع الخامس<br>تليفون: <a href="tel:+201000000000">٠١٠٠ ٠٠٠ ٠٠٠٠</a></div>
+    <div>الخدمات: كشف · تنظيف · حشو · عصب · تقويم · زراعة</div>
+    <div><a href="#booking">احجز موعد</a><br><a href="#services">الأسعار</a><br><a href="#doctors">الأطباء</a></div>
+  </div>
 </footer>
 </body>
 </html>
